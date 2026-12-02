@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+# company data written by gtm.py lives in each company folder, never here
+/gtm/
